@@ -1,1 +1,1 @@
-deb {{ bareos_url }}/current/xUbuntu_{{ ansible_distribution_version }} /
+deb {{ bareos_url }}/current/Ubuntu_{{ ansible_distribution_version }} /
